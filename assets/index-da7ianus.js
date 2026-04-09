@@ -1,0 +1,1 @@
+{"id":"/assets/index-da7ianus.js","path":"/assets/index-da7ianus.js","sha":"615d3293b06622e65dd4be75e208e28234fdf9b3","mime_type":"application/javascript","size":242702,"site_id":"323cbbf4-a4c7-4459-85b2-952411adb467","deploy_id":"6984ade07611fd3c8b01fbc5"}
